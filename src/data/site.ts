@@ -12,17 +12,19 @@ export const profile = {
 export type Company = {
 	name: string;
 	note?: string;
+	/** Path under `public/` (e.g. `/companies/itau.png`) */
+	logo?: string;
 };
 
 /** Employers and clients from career highlights — extend in one place. */
 export const companies: Company[] = [
-	{ name: 'Itaú Unibanco', note: 'Software Manager — engineering organization of 350+' },
-	{ name: 'PayPal (Venmo)', note: 'Production mobile & backend systems' },
-	{ name: 'Amazon Shipping', note: 'Large-scale delivery platform engineering' },
-	{ name: 'Globo', note: 'Broadcast & digital product engineering' },
-	{ name: 'Sephora', note: 'Retail digital & engineering' },
-	{ name: 'Airbnb', note: 'Production software engineering' },
-	{ name: 'Hospital Albert Einstein', note: 'Healthcare digital systems' },
+	{ name: 'Itaú Unibanco', note: 'Software Manager — engineering organization of 350+', logo: '/companies/itau.png' },
+	{ name: 'PayPal (Venmo)', note: 'Production mobile & backend systems', logo: '/companies/paypal.png' },
+	{ name: 'Amazon Shipping', note: 'Large-scale delivery platform engineering', logo: '/companies/amazon.png' },
+	{ name: 'Globo', note: 'Broadcast & digital product engineering', logo: '/companies/globo.png' },
+	{ name: 'Sephora', note: 'Retail digital & engineering', logo: '/companies/sephora.png' },
+	{ name: 'Airbnb', note: 'Production software engineering', logo: '/companies/airbnb.png' },
+	{ name: 'Hospital Albert Einstein', note: 'Healthcare digital systems', logo: '/companies/einstein.png' },
 ];
 
 export const highlights = [
@@ -152,6 +154,15 @@ export const projects: Project[] = [
 			'Multi-agent orchestration patterns—sequential pipelines, supervisor routing, parallel fan-out, and MCP hybrid tools with authz gates.',
 		href: 'https://github.com/CaioHAndradeLima/agents-strategies',
 		tags: ['Python', 'Agents', 'MCP', 'Eval'],
+		categories: ['ai-engineering'],
+		highlight: true,
+	},
+	{
+		name: 'agentkit-strategies',
+		summary:
+			'OpenAI AgentKit / Agents SDK patterns—handoff triage, manager agents-as-tools, GPT Actions OpenAPI bridge, and CI golden gates.',
+		href: 'https://github.com/CaioHAndradeLima/agentkit-strategies',
+		tags: ['Python', 'AgentKit', 'GPT Actions', 'OpenAPI', 'Eval'],
 		categories: ['ai-engineering'],
 		highlight: true,
 	},
